@@ -1,0 +1,8 @@
+# Not part of the site: never uploaded as a static asset (cloudflare/README.md).
+.git
+.gitignore
+.assetsignore
+.claude
+cloudflare
+README.md
+LICENSE
