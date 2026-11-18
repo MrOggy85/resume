@@ -1,1 +1,5 @@
 .claude/settings.local.json
+cloudflare/.env
+cloudflare/wrangler.jsonc
+cloudflare/node_modules
+cloudflare/.wrangler/
